@@ -40,6 +40,12 @@ ts-jest[config] (WARN) message TS151001: If you have issues related to imports, 
 }
 ```
 
-5. click Run button(green triangle)
-</br>
+5. click Run button(green triangle) </br>
+
 ![image](https://github.com/cys-alchera/NO_Algo_NO_Gain/assets/93898970/62bcd90c-6f1b-4dc6-8307-4fd43246d2db)
+
+result: </br>
+
+![image](https://github.com/cys-alchera/NO_Algo_NO_Gain/assets/93898970/8c04ee33-af58-478c-ae67-1ee665615483)
+
+
